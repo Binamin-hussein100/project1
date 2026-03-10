@@ -8,3 +8,4 @@ git add .
 git commit -m "initial commit"
 git status
 git remote add origin <ssh link>
+git push origin main
