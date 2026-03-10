@@ -1,5 +1,10 @@
 Create folder
 Initialize < git init>
 
-------------------
-Creating a github repo 
+------------------ remote
+Creating a github repo
+---------------------local
+git add .
+git commit -m "initial commit"
+git status
+git remote add origin <ssh link>
