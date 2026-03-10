@@ -1,0 +1,15 @@
+The project is structured into several React components, each representing a different section of the website. Here are the main components:
+
+*   Navbar: This component represents the navigation bar of the website. It's located in src/components/navbar.jsx.
+
+*   HeroSection: This component represents the hero section of the website. It's located in src/components/herosection.jsx.
+
+*   AboutSection: This component represents the about section of the website. It's located in src/components/aboutsection.jsx.
+
+*   ProductsSection: This component represents the products section of the website. It's located in src/components/product.jsx.
+
+*   TargetMarkets: This component represents the target markets section of the website. It's located in src/components/targetMarket.jsx.
+
+*   ContactSection: This component represents the contact section of the website. It's located in src/components/contactUs.jsx.
+
+*   Footer: This component represents the footer of the website. It's located in src/components/footer.jsx.
